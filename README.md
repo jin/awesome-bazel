@@ -905,6 +905,7 @@ Have something to contribute or discuss? [Open a pull request](https://github.co
 - [stackb/bazel-aquery-differ](https://github.com/stackb/bazel-aquery-differ) - View differences between two different aquery invocations.
 - [Bazel Steward](https://virtuslab.github.io/bazel-steward/) - Automate external dependency updates (Rules, Maven, Bazel itself)
 
+- [Zdgsd/rattle-pm](https://github.com/Zdgsd/rattle-pm) - cargo-rattle: Bazel fetch half of a package manager for proven code (crates.bzl + MODULE.bazel + BUILD); proof-carrying Rust packages.
 ### Toolchains
 
 Toolchains enable authors to decouple their rule logic from platform-based selection of tools.
